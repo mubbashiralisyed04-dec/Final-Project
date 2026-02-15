@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emporio Armani | Women Watches</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            color: #111;
+        }
+
+          .header{
+            text-align:center;
+            padding:20px 0;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        header {
+            background: rgb(2, 2, 59);
+            color: white;
+            padding: 15px 0;
+        }
+
+.top-header{
+    background-color:#0b2a45;   
+    text-align:center;
+    padding:20px 0;
+}
+
+.top-header h1{
+    margin:0;
+    color:white;
+}
+
+.navbar{
+    background-color:#0b2a45;  
+    text-align:center;
+    padding:15px 0;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 18px;
+    font-size:16px;
+}
+
+.navbar a:hover{
+    color:#d4a056;
+}
+
+        .brand {
+            font-size: 22px;
+            font-weight: bold;
+            color: #c4b8aa;
+        }
+
+    
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        .menu a:hover {
+            color: #c28b4b;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(58, 55, 55, 0.7), rgba(0, 0, 0, .7)),
+                url("https://bagallery.com/cdn/shop/products/16049793411f8492e88cbcd0145c30ed7e3a128413.jpg?v=1749048473&width=500") center/cover;
+            color: white;
+            padding: 220px 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            margin: 15px 0;
+        }
+
+        .hero button {
+            background: #b28551;
+            border: none;
+            padding: 12px 22px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 40px 0 20px;
+            font-size: 32px;
+        }
+
+        .products {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 0 15px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .card p {
+            color: #b28551;
+            font-weight: bold;
+        }
+
+        .card button {
+            margin-top: 10px;
+            background: #268015;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            cursor: pointer;
+        }
+        
+@media (max-width: 768px) {
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+    .navbar a {
+        margin: 5px 10px;
+        font-size: 14px;
+    }
+    .hero {
+        padding: 100px 20px;
+    }
+    .hero h1 {
+        font-size: 28px;
+    }
+   
+    .products, .categories {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+        gap: 15px;
+    }
+}
+
+        #ai-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #b28551;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            font-size: 24px;
+        }
+
+         #ai-window {
+             position: fixed;
+             bottom: 90px;
+             right: 20px;
+             width: 300px;
+             height: 400px;
+             background: white;
+             border-radius: 10px;
+             box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+             display: none;
+             flex-direction: column;
+             z-index: 1000;
+             overflow: hidden;
+             border: 1px solid #ddd;
+        }
+
+         .ai-header { 
+             background: #0b2a45; 
+             color: white; 
+             padding: 15px; 
+             font-weight: bold; 
+        }
+
+         #ai-body { 
+          flex: 1; 
+          padding: 15px; 
+          overflow-y: auto; 
+          color: #333; 
+          font-size: 14px; 
+       }
+
+         .ai-input { 
+          display: flex; 
+          border-top: 1px 
+          solid #eee; 
+       }
+
+         .ai-input input { 
+          flex: 1; 
+          border: none; 
+          padding: 12px; 
+          outline: none; 
+       } 
+
+       .ai-input button { 
+           background: #0b2a45; 
+           color: white; 
+           border: none; 
+           padding: 10px 15px; 
+           cursor: pointer; 
+        }
+
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<div id="ai-btn" onclick="toggleChat()">🤖</div>
+<div id="ai-window">
+    <div class="ai-header">Armani Assistant AI</div>
+    <div id="ai-body">Hello! How can I help you find the perfect watch today?</div>
+    <div class="ai-input">
+        <input type="text" id="ai-msg" placeholder="Ask something...">
+        <button onclick="askAI()">Send</button>
+    </div>
+</div>
+
+<script>
+    function toggleChat() {
+        const win = document.getElementById('ai-window');
+        win.style.display = win.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    function askAI() {
+        const input = document.getElementById('ai-msg');
+        const body = document.getElementById('ai-body');
+        if(!input.value) return;
+
+        body.innerHTML += `<div><b>You:</b> ${input.value}</div>`;
+        
+        setTimeout(() => {
+            let reply = "That's interesting! You can check our latest Mens and Womens collections for premium watches.";
+            if(input.value.toLowerCase().includes("price")) reply = "Our premium watches range from PKR 30,000 to PKR 150,000.";
+            if(input.value.toLowerCase().includes("smart")) reply = "Check our 'Smart Watches' section for the latest tech!";
+            
+            body.innerHTML += `<div style="margin-top:10px; color:#0b2a45;"><b>AI:</b> ${reply}</div>`;
+            body.scrollTop = body.scrollHeight;
+        }, 800);
+        
+        input.value = "";
+    }
+</script>
+<body>
+    <header>
+<div class="top-header">
+    <h1>Emporio Armani Watches</h1>
+</div>
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="mens.html">Mens</a>
+    <a href="womens1.html">Womens1</a>
+    <a href="luxury.html">Luxury Watches</a>
+    <a href="classic.html">Classic Watches</a>
+    <a href="smart.html">Smart Watches</a>
+</div>
+       </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Women Watches</h1>
+        <p>Premium Collection</p>
+        <button>Shop Now</button>
+    </section>
+
+    <h2 class="section-title">Women Watches</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://dreamspakistan.com/cdn/shop/files/67513.png?v=1759561429&width=600">
+            <h3>HUGO BOSS Allusion Gold <br> Stainless Steel Quartz Watch</h3>
+            <p>PKR 22,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://dreamspakistan.com/cdn/shop/files/72911.png?v=1756971993&width=600">
+            <h3>Armani Exchange Silver Mesh Bracelet Quartz Watch</h3>
+            <p>PKR 40,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://dreamspakistan.com/cdn/shop/files/63094.png?v=1758176564&width=600">
+            <h3>Fossil Boyfriend Blue Leather Strap Automatic Watch</h3>
+            <p>PKR 24,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://dreamspakistan.com/cdn/shop/files/72016.png?v=1766386670&width=600">
+            <h3>Emporio Armani Gianni T-Bar Leather Strap Quartz Watch</h3>
+            <p>PKR 39,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://dreamspakistan.com/cdn/shop/files/59810.png?v=1758108593&width=600">
+            <h3>Fossil Tailor Multifunction Blue Leather Strap Watch</h3>
+            <p>PKR 28,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVuSUURJ2cJADVpV0mfewAms5suI2vmSnkkg&s">
+            <h3>Radoicial cute Courapolie <br> golden Ladies Watch</h3>
+            <p>PKR 33,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://n.nordstrommedia.com/it/92d2766b-72ba-4925-b007-75f50a8cf375.jpeg?h=368&w=240&dpr=2">
+            <h3>Women's Watches & Watch <br> Straps Nordstrom</h3>
+            <p>PKR 44,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://7star.pk/wp-content/uploads/2021/11/4-8.jpg">
+            <h3>Rado Florence Diamonds <br> Ladies Watch</h3>
+            <p>PKR 25,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Emporio Armani Watches | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emporio Armani | Classic Watches</title>
+    <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            color: #111;
+        }
+
+        header {
+            background: rgb(2, 2, 59);
+            color: white;
+            padding: 15px 0;
+        }
+
+.top-header{
+    background-color:#0b2a45;   
+    text-align:center;
+    padding:20px 0;
+}
+
+.top-header h1{
+    margin:0;
+    color:white;
+}
+
+.navbar{
+    background-color:#0b2a45;  
+    text-align:center;
+    padding:15px 0;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 18px;
+    font-size:16px;
+}
+
+.navbar a:hover{
+    color:#d4a056;
+}
+
+        .brand {
+            font-size: 22px;
+            font-weight: bold;
+            color: #c4b8aa;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        .menu a:hover {
+            color: #c28b4b;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(58, 55, 55, 0.7), rgba(0, 0, 0, .7)),
+                url("https://images.saymedia-content.com/.image/ar_16:9%2Cc_fill%2Ccs_srgb%2Cq_auto:eco%2Cw_1200/MTk5MjQ5OTE0OTE0NDE2NTkw/top-classic-watches-for-professional-men.png") center/cover;
+            color: white;
+            padding: 220px 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            margin: 15px 0;
+        }
+
+        .hero button {
+            background: #b28551;
+            border: none;
+            padding: 12px 22px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 40px 0 20px;
+            font-size: 32px;
+        }
+
+        .products {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 0 15px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            font-size: 14px;
+            margin: 10px 0;
+        }
+
+        .card p {
+            color: #b28551;
+            font-weight: bold;
+        }
+
+        .card button {
+            margin-top: 10px;
+            background: #268015;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            cursor: pointer;
+        }
+        
+@media (max-width: 768px) {
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px;
+    }
+    .navbar a {
+        margin: 5px 10px;
+        font-size: 14px;
+    }
+    .hero {
+        padding: 100px 20px;
+    }
+    .hero h1 {
+        font-size: 28px;
+    }
+    
+    .products, .categories {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+        gap: 15px;
+    }
+}
+    
+        #ai-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #b28551;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            font-size: 24px;
+        }
+
+         #ai-window {
+             position: fixed;
+             bottom: 90px;
+             right: 20px;
+             width: 300px;
+             height: 400px;
+             background: white;
+             border-radius: 10px;
+             box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+             display: none;
+             flex-direction: column;
+             z-index: 1000;
+             overflow: hidden;
+             border: 1px solid #ddd;
+        }
+
+         .ai-header { 
+             background: #0b2a45; 
+             color: white; 
+             padding: 15px; 
+             font-weight: bold; 
+        }
+
+         #ai-body { 
+          flex: 1; 
+          padding: 15px; 
+          overflow-y: auto; 
+          color: #333; 
+          font-size: 14px; 
+       }
+
+         .ai-input { 
+          display: flex; 
+          border-top: 1px 
+          solid #eee; 
+       }
+
+         .ai-input input { 
+          flex: 1; 
+          border: none; 
+          padding: 12px; 
+          outline: none; 
+       } 
+
+       .ai-input button { 
+           background: #0b2a45; 
+           color: white; 
+           border: none; 
+           padding: 10px 15px; 
+           cursor: pointer; 
+        }
+
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<div id="ai-btn" onclick="toggleChat()">🤖</div>
+<div id="ai-window">
+    <div class="ai-header">Armani Assistant AI</div>
+    <div id="ai-body">Hello! How can I help you find the perfect watch today?</div>
+    <div class="ai-input">
+        <input type="text" id="ai-msg" placeholder="Ask something...">
+        <button onclick="askAI()">Send</button>
+    </div>
+</div>
+
+<script>
+    function toggleChat() {
+        const win = document.getElementById('ai-window');
+        win.style.display = win.style.display === 'flex' ? 'none' : 'flex';
+    }
+
+    function askAI() {
+        const input = document.getElementById('ai-msg');
+        const body = document.getElementById('ai-body');
+        if(!input.value) return;
+
+        body.innerHTML += `<div><b>You:</b> ${input.value}</div>`;
+        
+        // AI Logic Simulation
+        setTimeout(() => {
+            let reply = "That's interesting! You can check our latest Mens and Womens collections for premium watches.";
+            if(input.value.toLowerCase().includes("price")) reply = "Our premium watches range from PKR 30,000 to PKR 150,000.";
+            if(input.value.toLowerCase().includes("smart")) reply = "Check our 'Smart Watches' section for the latest tech!";
+            
+            body.innerHTML += `<div style="margin-top:10px; color:#0b2a45;"><b>AI:</b> ${reply}</div>`;
+            body.scrollTop = body.scrollHeight;
+        }, 800);
+        
+        input.value = "";
+    }
+</script>
+<body>
+
+    <header>
+<div class="top-header">
+    <h1>Emporio Armani Watches</h1>
+</div>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="mens.html">Mens</a>
+    <a href="womens1.html">Womens1</a>
+    <a href="luxury.html">Luxury Watches</a>
+    <a href="classic.html">Classic Watches</a>
+    <a href="smart.html">Smart Watches</a>
+</div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Classic Luxury Watches</h1>
+        <p>Premium Collection</p>
+        <button>Shop Now</button>
+    </section>
+
+    <h2 class="section-title">Men Watches</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://www.dhresource.com/webp/m/0x0/f2/albu/g10/M00/85/08/rBVaVl36LE-AIi5YAASXiaEOdmI926.jpg">
+            <h3>CURREN Luxury Classic Fashion Business Men Watches Wristwatch Stainless Steel Male watch</h3>
+            <p>PKR 130,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img
+                src="https://image.made-in-china.com/202f0j00HJQciFyRnUbV/Poedagar-P962-Fashion-for-Men-Luminous-Waterproof-Stainless-Steel-Quartz-Watch.webp">
+            <h3>Poedagar P962 Fashion <br> for Men Luminous Waterproof <br> Stainless Steel</h3>
+            <p>PKR 125,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScr3sZj3IZE7XXrqP3libZHkMt4h8cjgNLDQ&s">
+            <h3>Discover timeless style <br> with a Classic Wrist Watch from Maybrands.</h3>
+            <p>PKR 90,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/I/71WzbFFSD8L._AC_UY1000_.jpg">
+            <h3>Taxau Watches for Men <br> Stainless Steel Watch <br> for Men </h3>
+            <p>PKR 57,000</p>
+            <button>Add to Cart</button>
+
+        </div>
+        <div class="card">
+            <img src="https://watchprice.com.pk/media/catalog/product/cache/0bc64cf05ce55ea64906b5ecf43f19a4/t/i/tissot_1853_classic_men_watch.jpg"
+                alt="">
+            <h3>Tissot T-Classic Tissot <br> Tradition Silver Dial <br> Men's Watch</h3>
+            <p>PKR 45,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://i5.walmartimages.com/seo/OLEVS-Brown-Leather-Watches-Men-Classic-Large-Black-Face-Mens-Leather-Watch-Waterproof-Dress-Analog-Quartz-Men-Watches-Day-Date-Easy-Read-Men-s-Wrist_12f14a8d-4458-41f6-99ff-35b775cee7e0.94b5e7003087b4696b0d498debe2b0e9.png"
+                alt="">
+            <h3>OLEVS Brown Leather Watches <br> for Men Classic Analog <br> Quartz Men Watches</h3>
+            <p>PKR 45,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://sc04.alicdn.com/kf/H5e82b08e3c0743e595e3964fb6a6ef54V.jpg" alt="">
+            <h3>LOBINNI 19001 Men's Fashion <br> Business Watch Shanghai <br> Movement, Pointer Dia</h3>
+            <p>PKR 45,000</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://img.joomcdn.net/5f84eb57ea18dee471a7e61d76ee45130bd34117_original.jpeg" alt="">
+            <h3>OUPINKE Men's Watch Automatic Mechanical Watch Business <br> High-end Watch</h3>
+            <p>PKR 45,000</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+
+    <footer>
+        <p>© 2025 Emporio Armani Watches</p>
+    </footer>
+
+</body>
+</html>
